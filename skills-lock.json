@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "animated-voiceover": {
+      "source": "s1dashu/animated-voiceover",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "ae14cad27307bd5d643ff9f231da0799935a65099e0671c43bb13eccfe61054f"
+    }
+  }
+}
