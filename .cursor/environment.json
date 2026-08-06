@@ -1,0 +1,17 @@
+{
+  "name": "ab-stack Spring Boot",
+  "install": "chmod +x mvnw && ./mvnw dependency:resolve -B",
+  "terminals": [
+    {
+      "name": "spring-boot",
+      "command": "./mvnw spring-boot:run -B",
+      "description": "Spring Boot dev server on port 8080 (GET /name)"
+    }
+  ],
+  "ports": [
+    {
+      "name": "api",
+      "port": 8080
+    }
+  ]
+}
